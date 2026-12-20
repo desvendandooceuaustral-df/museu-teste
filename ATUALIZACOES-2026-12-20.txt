@@ -1,0 +1,50 @@
+MUSEU DESVENDANDO O CÉU AUSTRAL — ATUALIZAÇÕES
+Data: 20/12/2026
+
+ACERVO FOTOGRÁFICO
+- 100 arquivos de imagem ao todo dentro de src.
+- 16 imagens originais preservadas.
+- 83 imagens selecionadas do anexo incorporadas em src/assets/drive.
+- 1 fotografia coletiva da equipe no OASI preservada em src/assets/oasi-equipe.webp.
+- p084.webp não foi incluída para respeitar o limite máximo.
+- O manifesto ACERVO-FOTOGRAFICO.txt registra as imagens excluídas por repetição/semelhança.
+
+GALERIA (#galeria)
+- Carrossel automático com troca a cada 6 segundos.
+- Transição suave de entrada (fade) entre imagens e textos.
+- Navegação por setas e indicadores.
+- Controle para pausar e retomar a troca automática.
+- Pausa ao passar o mouse ou navegar por teclado.
+- Respeito à preferência do navegador por movimento reduzido.
+- Grade completa com as 100 imagens do acervo.
+
+PÁGINA DO MUSEU (#museu)
+- Fotos reorganizadas para mostrar perfis distintos de monitores e atividades: apresentação de acervo, mediação com crianças, atividade com visitante e registro coletivo da equipe.
+
+ATIVIDADES
+- Removidos os controles de filtro.
+- A lista de interesses do formulário não oferece “Oficinas e experimentos”.
+- A opção de palestras foi padronizada para “Palestras temáticas”.
+
+HISTÓRIA
+- Ajustado o período de 2014: ação em Serra Talhada em 28–29 de agosto e programação prevista do IFPE em setembro.
+- O link da Torre Malakoff foi direcionado para uma notícia específica sobre o observatório astronômico.
+- Os demais marcos mantêm seus links de arquivo/instituições correspondentes.
+
+VISITAÇÃO E CALENDÁRIO
+- Calendário de seleção de data integrado ao campo “Data de preferência”, com botão lateral para abrir/fechar.
+- Seleção de turnos e horários após escolher a data.
+- A escolha é uma solicitação de preferência, não uma reserva automática.
+- De 06/01/2027 a 29/01/2027: período identificado como “Férias no Museu”; haverá recebimento de público para atividades internas. Essas datas permanecem selecionáveis e dependem de confirmação da equipe.
+
+VALIDAÇÃO TÉCNICA
+- Sintaxe TSX/JSX verificada com o compilador TypeScript: sem diagnósticos de parsing.
+- Todos os caminhos de imagens importadas existem.
+- Total de imagens em src: 100; nenhum grupo de arquivos com hash idêntico foi encontrado.
+- A instalação das dependências não concluiu dentro do tempo disponível; por isso, a compilação integral do Vite não foi executada nesta sessão.
+
+REGRAS DE ANTECEDÊNCIA PARA AGENDAMENTO
+- O calendário bloqueia datas anteriores à data atual.
+- Também bloqueia datas que não respeitem o prazo mínimo de 7 (sete) dias corridos após a solicitação. Exemplo: uma solicitação feita no dia 1 permite escolher, no mínimo, o dia 8.
+- A regra é validada novamente no envio do formulário, além do bloqueio visual no calendário.
+- Foi incluída orientação formal explicando que o prazo permite planejar a atividade, separar e preparar materiais e organizar a disponibilidade dos monitores responsáveis pela execução.

@@ -1,0 +1,34 @@
+ACERVO FOTOGRÁFICO — DESVENDANDO O CÉU AUSTRAL
+Total final: 100 arquivos de imagem dentro de src (16 imagens originais + 83 imagens selecionadas do anexo + 1 registro coletivo da equipe no OASI).
+Foram removidas imagens duplicadas ou muito semelhantes.
+
+Imagens adicionadas: p001.webp a p083.webp.
+Registro coletivo adicional: src/assets/oasi-equipe.webp (integrado à galeria como a 100ª imagem).
+A imagem p084.webp foi excluída da pasta src para manter o limite máximo de 100 arquivos de imagem.
+Imagens originais preservadas: f1.webp a f16.webp.
+
+Duplicatas/semelhantes descartadas (arquivo → imagem mantida):
+- 02bcfa48-cf4a-4053-8960-148666ff41a5.jpg → f6.webp (distância visual 0)
+- 12218620-f2e3-44c8-a69a-e2624b7c9b5b.jpg → f13.webp (distância visual 0)
+- 126545b4-9886-4c35-92c5-f0fcec3d8c59.jpg → f3.webp (distância visual 0)
+- 1b4651ad-9d76-4f5c-bf2c-8d26a3d0b931.jpg → f5.webp (distância visual 0)
+- 4e82cf55-76c5-41ca-838c-896d99b5f8d6.jpg → f16.webp (distância visual 1)
+- 5f6b7474-7ecd-4798-b115-916c68db5eec.jpg → f4.webp (distância visual 1)
+- 60130463-d5d3-4f55-b833-f7b1d0182610.jpg → 32df2c0e-aac9-407b-8dd7-1da1f0dc089a.jpg (distância visual 0)
+- 6c041c95-c7b5-422f-86e9-cd2a95850691.jpg → f15.webp (distância visual 0)
+- 7bf237ad-fc28-41cc-8e91-54e8558b25f0.jpg → f1.webp (distância visual 1)
+- 7fc358bd-0ad8-4168-b189-da1c7d0762dd.jpg → 6f879252-e61b-4e02-8dad-c12fc3c47b40.jpg (distância visual 1)
+- 8731f503-57e6-408a-a722-dc9d671e2fa7.jpg → 57bdd49f-29d6-4227-8d85-4ed1dc1004f2.jpg (distância visual 0)
+- 91a83d42-7878-4c4c-9a3e-12c53e2e586b.jpg → f8.webp (distância visual 0)
+- 943ef386-e381-4e61-8504-d749a4c11d84.jpg → f2.webp (distância visual 0)
+- ad3bcccb-7641-4ef2-9fa7-813cab815816.jpg → 57bdd49f-29d6-4227-8d85-4ed1dc1004f2.jpg (distância visual 3)
+- b222214f-ccff-4775-b22e-6cb2f28cbacd.jpg → f14.webp (distância visual 1)
+- b7d1dfd3-54c5-4081-a39f-e7067aab4fe9.jpg → f7.webp (distância visual 3)
+- bf805f5b-03ab-4083-89c9-4baec0b43cec.jpg → f11.webp (distância visual 0)
+- cd86de1b-e023-46d8-8db3-06da5f5e88d0.jpg → f12.webp (distância visual 0)
+- d9d554ab-d69f-4a3f-98c0-5a30fa1852e1.jpg → 0d0f157b-325b-4454-ae79-b29b03f45a60.jpg (distância visual 4)
+- f226c6f3-c326-4418-8564-d0309931d148.jpg → f9.webp (distância visual 0)
+- f95a3d54-2fd2-484a-9061-f2b174b01c0b.jpg → f10.webp (distância visual 0)
+- fc1254f7-20bd-4642-ae83-ceb8103d5f23.jpg → 30d876bf-4323-4637-a0c3-1703947f4ff1.jpg (distância visual 0)
+
+As demais imagens do anexo não selecionadas foram excluídas para respeitar o limite de 100 e priorizar resolução/qualidade.
